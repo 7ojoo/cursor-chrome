@@ -1,2 +1,1 @@
-# cursor-chrome
 cursor chrome
